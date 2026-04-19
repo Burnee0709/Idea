@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="mn">
+  <head>
+    <meta charset="UTF-8" />
+    <title>❤️</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="screen" id="startScreen">
+      <h1>Сайнуу Мөнх-Одоо үүнийг сэтгэлээ шингээж хийсэн шүү❤️</h1>
+      <button onclick="start()">START ▶️</button>
+    </div>
+
+    <div class="screen" id="main" style="display: none">
+      <h1>Чи намайг тоох уу? ❤️</h1>
+
+      <button id="yesBtn" onclick="yesLove()">ТИЙМ 💖</button>
+      <button id="noBtn" onmouseover="moveButton()">ҮГҮЙ 😅</button>
+
+      <!-- 💌 СЭТГЭЛИЙН ҮГ -->
+      <div id="loveBox"></div>
+    </div>
+
+    <audio id="bgMusic" loop>
+      <source
+        src="Tenuun-Hamtdaa baival boloh uu (Lyrics) (1).mp3"
+        type="audio/mpeg"
+      />
+    </audio>
+
+    <script src="script.js"></script>
+  </body>
+</html>
